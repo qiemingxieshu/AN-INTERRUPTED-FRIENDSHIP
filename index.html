@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An Interrupted Friendship</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>An Interrupted Friendship</h1>
+        <div class="controls">
+            <button id="font-decrease">A-</button>
+            <button id="font-increase">A+</button>
+            <button id="theme-toggle">🌙</button>
+        </div>
+    </header>
+    
+    <nav id="toc">
+        <h2>Table of Contents</h2>
+        <ul id="chapter-list">
+            <!-- Chapters will be inserted here by JavaScript -->
+        </ul>
+    </nav>
+    
+    <main id="reader">
+        <div id="chapter-content">
+            <p>Select a chapter from the table of contents to begin reading.</p>
+        </div>
+        <div class="navigation">
+            <button id="prev-chapter" disabled>← Previous</button>
+            <button id="next-chapter" disabled>Next →</button>
+        </div>
+    </main>
+    
+    <footer>
+        <p>An Interrupted Friendship</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
